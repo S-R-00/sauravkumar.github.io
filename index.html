@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saurav Kumar - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Saurav Kumar</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#learning">Learning</a></li>
+                <li><a href="#assignments">Assignments</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Saurav Kumar</span></h1>
+                <p class="hero-subtitle">Student & Aspiring Developer</p>
+                <p class="hero-description">Passionate about learning, creating, and building innovative solutions</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View My Work</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/saurav-kumar-5b5207378" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/S-R-00" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:sauravkumar05667@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://twitter.com/SauravK36042275" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-image-container">
+                    <img id="profile-photo" src="" alt="Saurav Kumar" class="profile-photo" style="display: none;">
+                    <div class="profile-edit-overlay" id="profile-edit-overlay" style="display: none;">
+                        <label for="photo-upload" class="edit-photo-btn" title="Change Photo">
+                            <i class="fas fa-edit"></i>
+                        </label>
+                        <button class="delete-photo-btn" onclick="removeProfilePhoto()" title="Remove Photo">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                    <div class="profile-image-placeholder" id="profile-placeholder">
+                        <i class="fas fa-user"></i>
+                        <label for="photo-upload" class="upload-label">
+                            <i class="fas fa-camera"></i>
+                            <span>Upload Photo</span>
+                        </label>
+                    </div>
+                    <input type="file" id="photo-upload" accept="image/*" style="display: none;">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#introduction"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Self Introduction Video Section -->
+    <section id="introduction" class="introduction">
+        <div class="container">
+            <h2 class="section-title">Self Introduction</h2>
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <video id="intro-video" controls class="intro-video" style="display: none;">
+                        <source src="" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-placeholder" id="video-placeholder">
+                        <i class="fas fa-video"></i>
+                        <h3>Upload Your Introduction Video</h3>
+                        <p>Share a video introducing yourself, your background, and your goals</p>
+                        <label for="video-upload" class="btn btn-primary">
+                            <i class="fas fa-upload"></i> Upload Video
+                        </label>
+                        <input type="file" id="video-upload" accept="video/*" style="display: none;">
+                        <p class="video-hint">Supported formats: MP4, WebM, MOV</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                <h2 class="section-title" style="margin: 0;">About Me</h2>
+                <button class="btn btn-secondary edit-section-btn" onclick="editAboutSection()" title="Edit About Section">
+                    <i class="fas fa-edit"></i> Edit
+                </button>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p id="about-text-1">I'm a dedicated student with a passion for technology and innovation. Currently pursuing my studies, I'm constantly learning and exploring new technologies to expand my knowledge and skills.</p>
+                    <p id="about-text-2">My journey in technology started with curiosity and has evolved into a commitment to creating meaningful solutions. I enjoy working on projects that challenge me and help me grow both personally and professionally.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            
+                       
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">c,C++</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Technologies & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML/CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid" id="projects-grid">
+                <div class="project-card" data-project-id="1">
+                    <button class="edit-project-btn" onclick="editProject(1)" title="Edit Project">
+                        <i class="fas fa-edit"></i>
+                    </button>
+                    <div class="project-image">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Mini Induction Water Bottle</h3>
+                        <p>This mini induction water bottle runs on 12V DC and 4A, useful for traveling. Uses mutual induction technology for efficient heating.</p>
+                        <div class="project-tags">
+                            <span class="tag">Electronics</span>
+                            <span class="tag">Hardware</span>
+                            <span class="tag">DC Power</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-project-id="2">
+                    <button class="edit-project-btn" onclick="editProject(2)" title="Edit Project">
+                        <i class="fas fa-edit"></i>
+                    </button>
+                    <div class="project-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Ration Distribution System</h3>
+                        <p>I've made ration distribution system in which I have used c, c++, python.</p>
+                        <div class="project-tags">
+                            <span class="tag">C</span>
+                            <span class="tag">C++</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <button class="btn btn-secondary" onclick="addNewProject()">
+                    <i class="fas fa-plus"></i> Add New Project
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Section -->
+    <section id="learning" class="learning">
+        <div class="container">
+            <h2 class="section-title">Learning Journey</h2>
+            <div class="learning-content">
+                <div class="learning-grid">
+                    <div class="learning-card">
+                        <div class="learning-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3>Courses & Certifications</h3>
+                        <div class="learning-list" id="courses-list">
+                            <p class="empty-state">No courses added yet. Click to add your learning progress.</p>
+                        </div>
+                        <button class="btn btn-secondary add-item-btn" onclick="addLearningItem('course')">
+                            <i class="fas fa-plus"></i> Add Course
+                        </button>
+                    </div>
+                    <div class="learning-card">
+                        <div class="learning-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Achievements</h3>
+                        <div class="learning-list" id="achievements-list">
+                            <p class="empty-state">No achievements added yet. Click to add your achievements.</p>
+                        </div>
+                        <button class="btn btn-secondary add-item-btn" onclick="addLearningItem('achievement')">
+                            <i class="fas fa-plus"></i> Add Achievement
+                        </button>
+                    </div>
+                    <div class="learning-card">
+                        <div class="learning-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Skills Learned</h3>
+                        <div class="learning-list" id="skills-learned-list">
+                            <p class="empty-state">No skills added yet. Click to add skills you've learned.</p>
+                        </div>
+                        <button class="btn btn-secondary add-item-btn" onclick="addLearningItem('skill')">
+                            <i class="fas fa-plus"></i> Add Skill
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assignments Section -->
+    <section id="assignments" class="assignments">
+        <div class="container">
+            <h2 class="section-title">Assignments</h2>
+            <div class="assignments-content">
+                <div class="upload-section">
+                    <div class="upload-card">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <h3>Upload New Assignment</h3>
+                        <p>Upload your assignment files (PDF, DOC, DOCX, ZIP)</p>
+                        <form id="assignment-upload-form" class="upload-form">
+                            <div class="form-group">
+                                <input type="text" id="assignment-title" placeholder="Assignment Title" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="assignment-subject" placeholder="Subject/Course" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="date" id="assignment-date" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="assignment-description" placeholder="Description (optional)" rows="3"></textarea>
+                            </div>
+                            <div class="file-upload-wrapper">
+                                <label for="assignment-file" class="file-upload-label">
+                                    <i class="fas fa-file-upload"></i>
+                                    <span id="file-name">Choose File</span>
+                                </label>
+                                <input type="file" id="assignment-file" accept=".pdf,.doc,.docx,.zip" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-upload"></i> Upload Assignment
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="assignments-list">
+                    <h3>My Assignments</h3>
+                    <div class="assignments-grid" id="assignments-grid">
+                        <div class="empty-assignments">
+                            <i class="fas fa-folder-open"></i>
+                            <p>No assignments uploaded yet. Upload your first assignment above!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                <h2 class="section-title" style="margin: 0;">Education</h2>
+                <button class="btn btn-secondary edit-section-btn" onclick="addEducationItem()" title="Add Education">
+                    <i class="fas fa-plus"></i> Add Education
+                </button>
+            </div>
+            <div class="timeline" id="education-timeline">
+                <div class="timeline-item" data-education-id="1">
+                    <button class="edit-education-btn" onclick="editEducation(1)" title="Edit Education">
+                        <i class="fas fa-edit"></i>
+                    </button>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor's Degree</h3>
+                        <h4>Graphic Era Hill University, Dehradun, Uttarakhand</h4>
+                        <span class="timeline-date">2024-2028</span>
+                        <p>Currently pursuing my degree with focus on Computer Science and related fields. Maintaining excellent academic performance while engaging in various projects and activities.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-education-id="2">
+                    <button class="edit-education-btn" onclick="editEducation(2)" title="Edit Education">
+                        <i class="fas fa-edit"></i>
+                    </button>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>High School</h3>
+                        <h4>Army Public School, LBS Marg, Lucknow</h4>
+                        <span class="timeline-date">2020</span>
+                        <p>Completed high school education with strong foundation in mathematics, science, and physics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new opportunities, projects, or just having a conversation about technology!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>sauravkumar05667@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 8628915578</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Dehradun, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Student Portfolio. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Edit Modals -->
+    <!-- Assignment Edit Modal -->
+    <div id="assignment-edit-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Edit Assignment</h3>
+                <button class="close-modal" onclick="closeModal('assignment-edit-modal')">&times;</button>
+            </div>
+            <form id="assignment-edit-form" class="upload-form">
+                <div class="form-group">
+                    <input type="text" id="edit-assignment-title" placeholder="Assignment Title" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="edit-assignment-subject" placeholder="Subject/Course" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" id="edit-assignment-date" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="edit-assignment-description" placeholder="Description (optional)" rows="3"></textarea>
+                </div>
+                <div class="file-upload-wrapper">
+                    <label for="edit-assignment-file" class="file-upload-label">
+                        <i class="fas fa-file-upload"></i>
+                        <span id="edit-file-name">Change File (optional)</span>
+                    </label>
+                    <input type="file" id="edit-assignment-file" accept=".pdf,.doc,.docx,.zip">
+                </div>
+                <div style="display: flex; gap: 1rem;">
+                    <button type="submit" class="btn btn-primary" style="flex: 1;">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                    <button type="button" class="btn btn-secondary" onclick="closeModal('assignment-edit-modal')" style="flex: 1;">
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Project Edit Modal -->
+    <div id="project-edit-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="project-modal-title">Edit Project</h3>
+                <button class="close-modal" onclick="closeModal('project-edit-modal')">&times;</button>
+            </div>
+            <form id="project-edit-form" class="upload-form">
+                <div class="form-group">
+                    <input type="text" id="edit-project-title" placeholder="Project Title" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="edit-project-description" placeholder="Project Description" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="edit-project-tags" placeholder="Tags (comma separated)" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="edit-project-github" placeholder="GitHub Link (optional)">
+                </div>
+                <div class="form-group">
+                    <input type="text" id="edit-project-demo" placeholder="Demo Link (optional)">
+                </div>
+                <div style="display: flex; gap: 1rem;">
+                    <button type="submit" class="btn btn-primary" style="flex: 1;">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                    <button type="button" class="btn btn-secondary" onclick="closeModal('project-edit-modal')" style="flex: 1;">
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Education Edit Modal -->
+    <div id="education-edit-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="education-modal-title">Edit Education</h3>
+                <button class="close-modal" onclick="closeModal('education-edit-modal')">&times;</button>
+            </div>
+            <form id="education-edit-form" class="upload-form">
+                <div class="form-group">
+                    <input type="text" id="edit-education-degree" placeholder="Degree/Qualification" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="edit-education-institution" placeholder="Institution Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="edit-education-date" placeholder="Date/Year (e.g., 2024-2028)" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="edit-education-description" placeholder="Description" rows="3" required></textarea>
+                </div>
+                <div style="display: flex; gap: 1rem;">
+                    <button type="submit" class="btn btn-primary" style="flex: 1;">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                    <button type="button" class="btn btn-secondary" onclick="closeModal('education-edit-modal')" style="flex: 1;">
+                        Cancel
+                    </button>
+                    <button type="button" class="btn" onclick="deleteEducationItem()" style="flex: 1; background: rgba(236, 72, 153, 0.2); color: var(--accent-color);">
+                        <i class="fas fa-trash"></i> Delete
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- About Edit Modal -->
+    <div id="about-edit-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Edit About Section</h3>
+                <button class="close-modal" onclick="closeModal('about-edit-modal')">&times;</button>
+            </div>
+            <form id="about-edit-form" class="upload-form">
+                <div class="form-group">
+                    <label style="color: var(--text-secondary); margin-bottom: 0.5rem; display: block;">First Paragraph</label>
+                    <textarea id="edit-about-text-1" placeholder="First paragraph" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label style="color: var(--text-secondary); margin-bottom: 0.5rem; display: block;">Second Paragraph</label>
+                    <textarea id="edit-about-text-2" placeholder="Second paragraph" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label style="color: var(--text-secondary); margin-bottom: 0.5rem; display: block;">Projects Completed</label>
+                    <input type="text" id="edit-stat-projects" placeholder="e.g., 50+" required>
+                </div>
+                <div class="form-group">
+                    <label style="color: var(--text-secondary); margin-bottom: 0.5rem; display: block;">Years Learning</label>
+                    <input type="text" id="edit-stat-years" placeholder="e.g., 3+" required>
+                </div>
+                <div class="form-group">
+                    <label style="color: var(--text-secondary); margin-bottom: 0.5rem; display: block;">Technologies</label>
+                    <input type="text" id="edit-stat-tech" placeholder="e.g., 10+" required>
+                </div>
+                <div style="display: flex; gap: 1rem;">
+                    <button type="submit" class="btn btn-primary" style="flex: 1;">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                    <button type="button" class="btn btn-secondary" onclick="closeModal('about-edit-modal')" style="flex: 1;">
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
